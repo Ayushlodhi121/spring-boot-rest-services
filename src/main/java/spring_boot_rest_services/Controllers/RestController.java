@@ -6,8 +6,8 @@ import org.springframework.web.bind.annotation.RequestMethod;
 @org.springframework.web.bind.annotation.RestController
 public class RestController {
 
-    @RequestMapping(method = RequestMethod.GET, path = "/welcome")
-    public String getMessage(){
-        return "Welcome to this page";
-    }
+//    @RequestMapping(method = RequestMethod.GET, path = "/welcome")
+//    public String getMessage(){
+//        return "Welcome to this page";
+//    }
 }

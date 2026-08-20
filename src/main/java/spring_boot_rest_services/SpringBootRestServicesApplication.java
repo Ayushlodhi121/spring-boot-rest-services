@@ -9,5 +9,4 @@ public class SpringBootRestServicesApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(SpringBootRestServicesApplication.class, args);
 	}
-
 }
